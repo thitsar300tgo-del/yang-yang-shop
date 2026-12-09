@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #fdf8ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #fffaf0;
+  --bg-pill: #fef3c7;
+  --amber-600: #d97706;
+  --amber-500: #f59e0b;
+  --amber-400: #fbbf24;
+  --amber-100: #fef3c7;
+  --amber-50: #fffbeb;
+  --ink-main: #292012;
+  --ink-muted: #786446;
+  --ink-soft: #9c8665;
+  --border-soft: #f3e4c3;
+  --border-strong: #e8cfa0;
+  --success-bg: #dcfce7;
+  --success-text: #15803d;
+  --warn-bg: #fef3c7;
+  --warn-text: #b45309;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--ink-main);
+  font-family: "Plus Jakarta Sans", "Noto Sans Myanmar", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", "Plus Jakarta Sans", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
